@@ -6,8 +6,8 @@ A equipe saiu e o app nao roda mais.
 
 ## Aluno
 
-- Nome: Vitor Carosio
-- Matricula: 1250118623
+- Nome: 
+- Matricula: 
 
 ## Como rodar
 
